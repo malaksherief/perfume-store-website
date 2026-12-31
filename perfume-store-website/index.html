@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pro1front</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+<div class="search-container">
+    <a href="#" class="home-icon">
+        <i class="fas fa-home"></i> 
+    </a>
+    <div class="search-box">
+        <i class="fas fa-search search-input-icon"></i>
+        <input type="text" placeholder=" Search here...">
+    </div>
+</div>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="#pages">Pages <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="dropdown">
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary header-btn">Get Quote</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="container hero-inner">
+    <h1 class="reveal">WE ARE Creative AGENCY</h1>
+    <p class="hero-text reveal">Discover a world of luxury fragrances with our exclusive collection,blending authenticity and elegance to offer you an unforgettable alfactory experience.</p>
+    <div class="hero-btns reveal">
+      <a href="#services" class="btn btn-primary">learn more</a>
+      <a href="#video" class="btn btn-outline"> Get started!</a>
+    </div>
+  </div>
+  <div class="scroll-down"><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+<section class="section welcome" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">OUR PROMISE</span>
+      <h2>Welcome To Experience Pure Luxury</h2>
+      <p>We craft premium, long-lasting fragrances using the finest natural ingredients to match your unique personality and style.</p>
+    </div>
+    <div class="grid grid-4 welcome-cards">
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-vial"></i></div>
+        <h3>Master Perfumery</h3>
+        <p>We craft unique scent blends designed by expert perfumers to give you a distinctive and unforgettable presence.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-gift"></i></div>
+        <h3>Elegant Packaging</h3>
+        <p>Every perfume comes in an elegantly designed bottle and premium packaging, making it the perfect luxury gift..</p>
+      </div>
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-droplet"></i></div>
+        <h3>Long-Lasting Formula</h3>
+        <p>We use high-concentration oil formulations to ensure your perfume stays fresh and active for hours.</p>
+      </div>
+      <div class="card feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-headphones"></i></div>
+        <h3>Scent Consultation</h3>
+        <p>Need help choosing? Our fragrance experts are ready to assist you in picking the perfect scent for your style.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="stats-section parallax" id="stats">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="grid grid-4 stats-grid">
+      <div class="stat-item">
+      <br><br><br><br><br><br><br><br>
+      </div>
+      <div class="stat-item">
+  
+      </div>
+      <div class="stat-item">
+      
+      </div>
+      <div class="stat-item">
+      
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section works" id="works">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Portfolio</span>
+      <h2>Featured Works</h2>
+      <p>A small selection of recent projects across product design, branding and web engineering.</p>
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="branding">Oriental</button>
+      <button class="filter-btn" data-filter="web">Floral</button>
+      <button class="filter-btn" data-filter="app">Woody</button>
+    </div>
+    <div class="grid grid-3 works-grid">
+      <figure class="work-item" data-cat="web">
+        <img src="img5.jpg" alt="Team collaborating on a web project">
+        <figcaption class="work-overlay">  
+          <div class="work-icons">
+            <a href="#" aria-label="Like"><i class="fa-regular fa-heart"></i></a>
+            <a href="#" aria-label="View"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="work-item" data-cat="branding">
+        <img src="img3.jpg" alt="Branding moodboard and packaging">
+        <figcaption class="work-overlay">
+          <div class="work-icons">
+            <a href="#" aria-label="Like"><i class="fa-regular fa-heart"></i></a>
+            <a href="#" aria-label="View"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="work-item" data-cat="app">
+        <img src="img11.jpg" alt="Mobile app interface on a phone">
+        <figcaption class="work-overlay">
+          <div class="work-icons">
+            <a href="#" aria-label="Like"><i class="fa-regular fa-heart"></i></a>
+            <a href="#" aria-label="View"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="work-item" data-cat="web">
+        <img src="img6.jpg" alt="Laptop showing analytics dashboard">
+        <figcaption class="work-overlay"> 
+          <div class="work-icons">
+            <a href="#" aria-label="Like"><i class="fa-regular fa-heart"></i></a>
+            <a href="#" aria-label="View"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="work-item" data-cat="branding">
+        <img src="img12.jpg" alt="Print branding materials on a desk">
+        <figcaption class="work-overlay">
+          <div class="work-icons">
+            <a href="#" aria-label="Like"><i class="fa-regular fa-heart"></i></a>
+            <a href="#" aria-label="View"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="work-item" data-cat="app">
+        <img src="img9.jpg" alt="Person holding phone with app open">
+        <figcaption class="work-overlay">
+          <div class="work-icons">
+            <a href="#" aria-label="Like"><i class="fa-regular fa-heart"></i></a>
+            <a href="#" aria-label="View"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Pricing</span>
+      <h2>Pricing Table</h2>
+    </div>
+    <div class="grid grid-3 pricing-grid">
+      <div class="card pricing-card">
+        <h3>ESSENTIAL</h3>
+        <p class="price"><span>$</span>29<sub>/mo</sub></p>
+        <p class="plan-desc">Perfect for casual daily wear.</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 1 Bottle</li>
+          <li><i class="fa-solid fa-check"></i>Casual & Fresh Scents</li>
+          <li><i class="fa-solid fa-check"></i> Standard Delivery</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> No Premium Scents</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> Custom Engraving</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Choose</a>
+      </div>
+      <div class="card pricing-card featured">
+        <span class="ribbon">SIGNATURE</span>
+        <h3>Professional</h3>
+        <p class="price"><span>$</span>59<sub>/mo</sub></p>
+        <p class="plan-desc">Our best-seller for long-lasting impression.</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 1 Premium Bottle (100ml)</li>
+          <li><i class="fa-solid fa-check"></i> High Stability (24h+)</li>
+          <li><i class="fa-solid fa-check"></i> 1 Free Mini Sample</li>
+          <li><i class="fa-solid fa-check"></i> Free Fast Shipping</li>
+          <li class="off"><i class="fa-solid fa-xmark"></i> Custom Engraving</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Choose </a>
+      </div>
+      <div class="card pricing-card">
+        <h3>ROYAL LUXURY</h3>
+        <p class="price"><span>$</span>99<sub>/mo</sub></p>
+        <p class="plan-desc">The ultimate gift box for special occasions.</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Premium Gift Box (2 Bottles)</li>
+          <li><i class="fa-solid fa-check"></i> Free Custom Engraving</li>
+          <li><i class="fa-solid fa-check"></i>Rare & Exotic Ingredients</li>
+          <li><i class="fa-solid fa-check"></i>VIP Express Delivery</li>
+          <li><i class="fa-solid fa-check"></i> 15% Next Purchase Discount</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Choose</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="testimonial-section parallax" id="testimonials">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="section-head light">
+      <span class="tag">Testimonials</span>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="testimonial-slider">
+      <div class="testimonial-item active">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+        <p>"I ordered their signature fragrance, and I am absolutely in love! The scent is incredibly rich and lasted all day long. I received so many compliments.</p>
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Amelia Hart portrait">
+        <h4>Amelia Hart</h4>
+        <span>Founder, Northlane Co.</span>
+      </div>
+      <div class="testimonial-item">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+        <p>The packaging is pure luxury! It felt like opening a high-end royal gift. This has officially become my go-to store for buying gifts for my loved ones</p>
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80" alt="Daniel Cho portrait">
+        <h4>Daniel Cho</h4>
+        <span>CTO, Fieldwork</span>
+      </div>
+      <div class="testimonial-item">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+        <p>Super fast delivery and top-notch customer support! The scent matches the description perfectly. I will definitely be ordering again very soon.</p>
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Priya Nair portrait">
+        <h4>Priya Nair</h4>
+        <span>Marketing Lead, Vela</span>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonialDots"></div>
+  </div>
+</section>
+<section class="section team" id="team">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">The people</span>
+      <h2>Our Experts</h2>
+      <p>A passionate team of master perfumers and designers crafting luxury fragrances just for you.</p>
+    </div>
+    <div class="grid grid-4 team-grid">
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80" alt="Portrait of Marcus Lee">
+          <div class="team-social">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <h3>Marcus Lee</h3>
+        <span>Master Perfumer</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=80" alt="Portrait of Sofia Reyes">
+          <div class="team-social">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <h3>Sofia Reyes</h3>
+        <span>Bottle & Packaging Designer</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=80" alt="Portrait of James Okafor">
+          <div class="team-social">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <h3>James Okafor</h3>
+        <span>Sourcing Specialist</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=500&q=80" alt="Portrait of Elena Petrova">
+          <div class="team-social">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <h3>Elena Petrova</h3>
+        <span>Fragrance Consultant</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section blog" id="blog">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Insights</span>
+      <h2>Latest From The Blog</h2>
+      <p>Notes on design, engineering and growth from the team.</p>
+    </div>
+
+    <div class="grid grid-3 blog-grid">
+      <article class="card blog-card">
+        <div class="blog-thumb">
+          <img src="img2.jpg" alt="Designer sketching wireframes">
+          <span class="blog-date">Jun 12</span>
+        </div>
+        <div class="blog-body">
+          <span class="blog-category">FRAGRANCE TIPS</span>
+          <h3><a href="#">How to Choose Your Perfect Signature Scent</a></h3>
+          <p>Discover the secrets of perfume notes and how to find a fragrance that perfectly matches your personality.</p>
+          <a href="#" class="card-link">Read more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="card blog-card">
+        <div class="blog-thumb">
+          <img src="img13.jpg" alt="Developer working on code">
+          <span class="blog-date">May 28</span>
+        </div>
+        <div class="blog-body">
+          <span class="blog-category">SCENT GUIDE</span>
+          <h3><a href="#">5 Simple Tricks to Make Your Perfume Last All Day</a></h3>
+          <p>Learn the best spots to apply your fragrance and how to store your bottles to preserve their raw, oil concentration.</p>
+          <a href="#" class="card-link">Read more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="card blog-card">
+        <div class="blog-thumb">
+          <img src="img12.jpg" alt="Team reviewing analytics on a screen">
+          <span class="blog-date">May 09</span>
+        </div>
+        <div class="blog-body">
+          <span class="blog-category">PERFUME TRENDS</span>
+          <h3><a href="#">EDP vs EDT: What Actually is the Difference?</a></h3>
+          <p>We break down the science of fragrance concentrations so you know exactly what you are paying for.</p>
+          <a href="#" class="card-link">Read more <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="newsletter">
+  <div class="container newsletter-inner">
+    <div>
+      <h2>Join Our Newsletter</h2>
+      <p>Get product updates, design notes and the occasional discount. No spam, unsubscribe any time.</p>
+    </div>
+    <form class="newsletter-form" onsubmit="return false;">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+  </div>
+</section>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>
